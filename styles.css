@@ -305,6 +305,24 @@ input:focus {
   background: #ffffff;
 }
 
+.feature-card-soon {
+  position: relative;
+  background: var(--section);
+}
+
+.feature-badge {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  padding: 2px 10px;
+  border: 1px solid var(--accent-line);
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 600;
+}
+
 .feature-icon {
   display: flex;
   width: 48px;

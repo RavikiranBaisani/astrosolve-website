@@ -1,9 +1,9 @@
 # AstroSolve
 
-> AstroSolve is a pre-launch platform connecting users in India with astrologers for live
-> paid consultations (chat, voice, video), personalised Kundli (Vedic birth chart) readings,
-> Kundli matching for marriage, and daily horoscopes in Hindi, English, Tamil, Bengali,
-> Telugu, and other Indian languages.
+> AstroSolve is a pre-launch platform connecting users in India with verified astrologers
+> for live paid consultations by chat and voice call, in Hindi, English, Tamil, Bengali,
+> Telugu, and other Indian languages. Daily horoscopes, Kundli (Vedic birth chart) readings,
+> and Kundli matching are planned for a later release.
 
 The public website (this site) is currently a pre-launch marketing site: it explains what
 AstroSolve is building and collects sign-ups from astrologers who want early access before
@@ -20,6 +20,8 @@ website itself.
 - [Privacy Policy](https://astrosolve.co/privacy-policy.html)
 - [Terms of Service](https://astrosolve.co/terms.html)
 - [Refund and Cancellation Policy](https://astrosolve.co/refund-policy.html)
+- [Shipping and Delivery Policy](https://astrosolve.co/shipping-policy.html)
+- [Contact Us](https://astrosolve.co/contact.html)
 - [Delete your account](https://astrosolve.co/delete-account.html)
 
 ## Blog
